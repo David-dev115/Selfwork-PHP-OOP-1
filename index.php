@@ -76,13 +76,13 @@ $chanel = new Company ('Chanel' , 'Francia' , 40);
 $aulab->presentati();
 // $aulab->spese_ann(12);
 $aulab->print_spese_ann(12);
+$parkside->print_spese_ann(12);
+
 $aulab->calc_spese_totali(12);
 $parkside->calc_spese_totali(12);
 Company::print_somma_spese_tot();
 
 // print_r($aulab);
-
-// carico esercizio
 
 
 
